@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Peta Lampu Jalan</title>
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+}
+
+#map{
+height:100vh;
+}
+
+#panel{
+position:absolute;
+top:10px;
+left:10px;
+background:white;
+padding:10px;
+border-radius:6px;
+z-index:1000;
+box-shadow:0 0 5px rgba(0,0,0,0.3);
+}
+
+input{
+width:140px;
+margin-bottom:5px;
+}
+
+button{
+width:100%;
+margin-top:5px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="panel">
+
+<b>Tambah Titik Lampu</b><br><br>
+
+Latitude<br>
+<input id="lat"><br>
+
+Longitude<br>
+<input id="lng"><br>
+
+<button onclick="tambahTitik()">Tambah Titik</button>
+
+<button onclick="exportCSV()">Export CSV</button>
+
+<button onclick="hapusSemua()">Hapus Semua</button>
+
+</div>
+
+<div id="map"></div>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
